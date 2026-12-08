@@ -1,0 +1,6 @@
+{
+  "name": "CircuitMind AI — Multimodal Datasheet & Breadboard Troubleshooter",
+  "description": "Hardware diagnostics workbench that cross-references component PDF datasheets against breadboard photographs to surface wiring faults, pinout mismatches, and multimeter checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
